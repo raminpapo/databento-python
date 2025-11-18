@@ -1,0 +1,1712 @@
+{
+  "repo_source": "/home/user/databento-python",
+  "repo_fingerprint": "65a6a8f07a3bc5f3cedab74042acc69568a94b08",
+  "generator_version": "1.0.0",
+  "generated_at": "2025-11-18T22:26:18.769796",
+  "stats": {
+    "files_scanned": 188,
+    "docs_created": 379,
+    "words_estimated": 93276,
+    "bytes_written": 1654961,
+    "binary_files_count": 73,
+    "errors_count": 0
+  },
+  "file_map": {
+    "CONTRIBUTING.md": {
+      "path": "CONTRIBUTING.md",
+      "full_path": "/home/user/databento-python/CONTRIBUTING.md",
+      "type": "text",
+      "size": 378,
+      "folder": "root"
+    },
+    "README.md": {
+      "path": "README.md",
+      "full_path": "/home/user/databento-python/README.md",
+      "type": "text",
+      "size": 5013,
+      "folder": "root"
+    },
+    "pyproject.toml": {
+      "path": "pyproject.toml",
+      "full_path": "/home/user/databento-python/pyproject.toml",
+      "type": "text",
+      "size": 2206,
+      "folder": "root"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "path": "CODE_OF_CONDUCT.md",
+      "full_path": "/home/user/databento-python/CODE_OF_CONDUCT.md",
+      "type": "text",
+      "size": 5224,
+      "folder": "root"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "full_path": "/home/user/databento-python/LICENSE",
+      "type": "text",
+      "size": 9694,
+      "folder": "root"
+    },
+    "CHANGELOG.md": {
+      "path": "CHANGELOG.md",
+      "full_path": "/home/user/databento-python/CHANGELOG.md",
+      "type": "text",
+      "size": 43272,
+      "folder": "root"
+    },
+    "generate_repo_book.py": {
+      "path": "generate_repo_book.py",
+      "full_path": "/home/user/databento-python/generate_repo_book.py",
+      "type": "text",
+      "size": 39901,
+      "folder": "root"
+    },
+    "examples/historical_timeseries_to_df.py": {
+      "path": "examples/historical_timeseries_to_df.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_to_df.py",
+      "type": "text",
+      "size": 507,
+      "folder": "examples"
+    },
+    "examples/historical_batch_list_jobs.py": {
+      "path": "examples/historical_batch_list_jobs.py",
+      "full_path": "/home/user/databento-python/examples/historical_batch_list_jobs.py",
+      "type": "text",
+      "size": 350,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_replay.py": {
+      "path": "examples/historical_timeseries_replay.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_replay.py",
+      "type": "text",
+      "size": 453,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_to_ndarray.py": {
+      "path": "examples/historical_timeseries_to_ndarray.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_to_ndarray.py",
+      "type": "text",
+      "size": 508,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_list_unit_price.py": {
+      "path": "examples/historical_metadata_list_unit_price.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_list_unit_price.py",
+      "type": "text",
+      "size": 245,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_to_file.py": {
+      "path": "examples/historical_timeseries_to_file.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_to_file.py",
+      "type": "text",
+      "size": 618,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_get_billable_size.py": {
+      "path": "examples/historical_metadata_get_billable_size.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_get_billable_size.py",
+      "type": "text",
+      "size": 338,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_get_dataset_condition.py": {
+      "path": "examples/historical_metadata_get_dataset_condition.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_get_dataset_condition.py",
+      "type": "text",
+      "size": 246,
+      "folder": "examples"
+    },
+    "examples/historical_batch_list_files.py": {
+      "path": "examples/historical_batch_list_files.py",
+      "full_path": "/home/user/databento-python/examples/historical_batch_list_files.py",
+      "type": "text",
+      "size": 290,
+      "folder": "examples"
+    },
+    "examples/reference_adjustment_factors.py": {
+      "path": "examples/reference_adjustment_factors.py",
+      "full_path": "/home/user/databento-python/examples/reference_adjustment_factors.py",
+      "type": "text",
+      "size": 344,
+      "folder": "examples"
+    },
+    "examples/live_smoke_test.py": {
+      "path": "examples/live_smoke_test.py",
+      "full_path": "/home/user/databento-python/examples/live_smoke_test.py",
+      "type": "text",
+      "size": 3740,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_get_dataset_range.py": {
+      "path": "examples/historical_metadata_get_dataset_range.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_get_dataset_range.py",
+      "type": "text",
+      "size": 254,
+      "folder": "examples"
+    },
+    "examples/historical_batch_submit_job.py": {
+      "path": "examples/historical_batch_submit_job.py",
+      "full_path": "/home/user/databento-python/examples/historical_batch_submit_job.py",
+      "type": "text",
+      "size": 511,
+      "folder": "examples"
+    },
+    "examples/historical_symbology_resolve.py": {
+      "path": "examples/historical_symbology_resolve.py",
+      "full_path": "/home/user/databento-python/examples/historical_symbology_resolve.py",
+      "type": "text",
+      "size": 438,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_async.py": {
+      "path": "examples/historical_timeseries_async.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_async.py",
+      "type": "text",
+      "size": 586,
+      "folder": "examples"
+    },
+    "examples/historical_batch_download.py": {
+      "path": "examples/historical_batch_download.py",
+      "full_path": "/home/user/databento-python/examples/historical_batch_download.py",
+      "type": "text",
+      "size": 425,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_get_record_count.py": {
+      "path": "examples/historical_metadata_get_record_count.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_get_record_count.py",
+      "type": "text",
+      "size": 339,
+      "folder": "examples"
+    },
+    "examples/reference_security_master_get_last.py": {
+      "path": "examples/reference_security_master_get_last.py",
+      "full_path": "/home/user/databento-python/examples/reference_security_master_get_last.py",
+      "type": "text",
+      "size": 326,
+      "folder": "examples"
+    },
+    "examples/historical_batch_download_async.py": {
+      "path": "examples/historical_batch_download_async.py",
+      "full_path": "/home/user/databento-python/examples/historical_batch_download_async.py",
+      "type": "text",
+      "size": 561,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_from_file.py": {
+      "path": "examples/historical_timeseries_from_file.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_from_file.py",
+      "type": "text",
+      "size": 328,
+      "folder": "examples"
+    },
+    "examples/historical_metadata_get_cost.py": {
+      "path": "examples/historical_metadata_get_cost.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata_get_cost.py",
+      "type": "text",
+      "size": 317,
+      "folder": "examples"
+    },
+    "examples/historical_timeseries_disk_io.py": {
+      "path": "examples/historical_timeseries_disk_io.py",
+      "full_path": "/home/user/databento-python/examples/historical_timeseries_disk_io.py",
+      "type": "text",
+      "size": 557,
+      "folder": "examples"
+    },
+    "examples/reference_security_master_get_range.py": {
+      "path": "examples/reference_security_master_get_range.py",
+      "full_path": "/home/user/databento-python/examples/reference_security_master_get_range.py",
+      "type": "text",
+      "size": 352,
+      "folder": "examples"
+    },
+    "examples/reference_corporate_actions.py": {
+      "path": "examples/reference_corporate_actions.py",
+      "full_path": "/home/user/databento-python/examples/reference_corporate_actions.py",
+      "type": "text",
+      "size": 426,
+      "folder": "examples"
+    },
+    "examples/historical_metadata.py": {
+      "path": "examples/historical_metadata.py",
+      "full_path": "/home/user/databento-python/examples/historical_metadata.py",
+      "type": "text",
+      "size": 342,
+      "folder": "examples"
+    },
+    "tests/test_historical_warnings.py": {
+      "path": "tests/test_historical_warnings.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_warnings.py",
+      "type": "text",
+      "size": 2158,
+      "folder": "tests"
+    },
+    "tests/test_common_parsing.py": {
+      "path": "tests/test_common_parsing.py",
+      "full_path": "/home/user/databento-python/tests/test_common_parsing.py",
+      "type": "text",
+      "size": 11172,
+      "folder": "tests"
+    },
+    "tests/test_live_gateway_messages.py": {
+      "path": "tests/test_live_gateway_messages.py",
+      "full_path": "/home/user/databento-python/tests/test_live_gateway_messages.py",
+      "type": "text",
+      "size": 11547,
+      "folder": "tests"
+    },
+    "tests/test_historical_timeseries.py": {
+      "path": "tests/test_historical_timeseries.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_timeseries.py",
+      "type": "text",
+      "size": 5519,
+      "folder": "tests"
+    },
+    "tests/test_historical_metadata.py": {
+      "path": "tests/test_historical_metadata.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_metadata.py",
+      "type": "text",
+      "size": 10066,
+      "folder": "tests"
+    },
+    "tests/test_common_cram.py": {
+      "path": "tests/test_common_cram.py",
+      "full_path": "/home/user/databento-python/tests/test_common_cram.py",
+      "type": "text",
+      "size": 1037,
+      "folder": "tests"
+    },
+    "tests/test_live_client_reconnect.py": {
+      "path": "tests/test_live_client_reconnect.py",
+      "full_path": "/home/user/databento-python/tests/test_live_client_reconnect.py",
+      "type": "text",
+      "size": 6652,
+      "folder": "tests"
+    },
+    "tests/test_reference_security.py": {
+      "path": "tests/test_reference_security.py",
+      "full_path": "/home/user/databento-python/tests/test_reference_security.py",
+      "type": "text",
+      "size": 7426,
+      "folder": "tests"
+    },
+    "tests/test_live_client.py": {
+      "path": "tests/test_live_client.py",
+      "full_path": "/home/user/databento-python/tests/test_live_client.py",
+      "type": "text",
+      "size": 41516,
+      "folder": "tests"
+    },
+    "tests/test_common_enums.py": {
+      "path": "tests/test_common_enums.py",
+      "full_path": "/home/user/databento-python/tests/test_common_enums.py",
+      "type": "text",
+      "size": 6215,
+      "folder": "tests"
+    },
+    "tests/test_release.py": {
+      "path": "tests/test_release.py",
+      "full_path": "/home/user/databento-python/tests/test_release.py",
+      "type": "text",
+      "size": 2604,
+      "folder": "tests"
+    },
+    "tests/conftest.py": {
+      "path": "tests/conftest.py",
+      "full_path": "/home/user/databento-python/tests/conftest.py",
+      "type": "text",
+      "size": 6804,
+      "folder": "tests"
+    },
+    "tests/test_reference_corporate.py": {
+      "path": "tests/test_reference_corporate.py",
+      "full_path": "/home/user/databento-python/tests/test_reference_corporate.py",
+      "type": "text",
+      "size": 7392,
+      "folder": "tests"
+    },
+    "tests/test_reference_adjustment.py": {
+      "path": "tests/test_reference_adjustment.py",
+      "full_path": "/home/user/databento-python/tests/test_reference_adjustment.py",
+      "type": "text",
+      "size": 3997,
+      "folder": "tests"
+    },
+    "tests/__init__.py": {
+      "path": "tests/__init__.py",
+      "full_path": "/home/user/databento-python/tests/__init__.py",
+      "type": "text",
+      "size": 218,
+      "folder": "tests"
+    },
+    "tests/test_common_symbology.py": {
+      "path": "tests/test_common_symbology.py",
+      "full_path": "/home/user/databento-python/tests/test_common_symbology.py",
+      "type": "text",
+      "size": 25210,
+      "folder": "tests"
+    },
+    "tests/test_historical_data.py": {
+      "path": "tests/test_historical_data.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_data.py",
+      "type": "text",
+      "size": 3898,
+      "folder": "tests"
+    },
+    "tests/test_historical_error.py": {
+      "path": "tests/test_historical_error.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_error.py",
+      "type": "text",
+      "size": 2755,
+      "folder": "tests"
+    },
+    "tests/test_bento_compression.py": {
+      "path": "tests/test_bento_compression.py",
+      "full_path": "/home/user/databento-python/tests/test_bento_compression.py",
+      "type": "text",
+      "size": 1543,
+      "folder": "tests"
+    },
+    "tests/test_live_session.py": {
+      "path": "tests/test_live_session.py",
+      "full_path": "/home/user/databento-python/tests/test_live_session.py",
+      "type": "text",
+      "size": 982,
+      "folder": "tests"
+    },
+    "tests/test_common_iterator.py": {
+      "path": "tests/test_common_iterator.py",
+      "full_path": "/home/user/databento-python/tests/test_common_iterator.py",
+      "type": "text",
+      "size": 653,
+      "folder": "tests"
+    },
+    "tests/test_common_validation.py": {
+      "path": "tests/test_common_validation.py",
+      "full_path": "/home/user/databento-python/tests/test_common_validation.py",
+      "type": "text",
+      "size": 4978,
+      "folder": "tests"
+    },
+    "tests/test_historical_bento.py": {
+      "path": "tests/test_historical_bento.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_bento.py",
+      "type": "text",
+      "size": 55413,
+      "folder": "tests"
+    },
+    "tests/test_live_protocol.py": {
+      "path": "tests/test_live_protocol.py",
+      "full_path": "/home/user/databento-python/tests/test_live_protocol.py",
+      "type": "text",
+      "size": 2917,
+      "folder": "tests"
+    },
+    "tests/test_historical_client.py": {
+      "path": "tests/test_historical_client.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_client.py",
+      "type": "text",
+      "size": 5115,
+      "folder": "tests"
+    },
+    "tests/test_historical_batch.py": {
+      "path": "tests/test_historical_batch.py",
+      "full_path": "/home/user/databento-python/tests/test_historical_batch.py",
+      "type": "text",
+      "size": 18316,
+      "folder": "tests"
+    },
+    "tests/test_bento_data_source.py": {
+      "path": "tests/test_bento_data_source.py",
+      "full_path": "/home/user/databento-python/tests/test_bento_data_source.py",
+      "type": "text",
+      "size": 1656,
+      "folder": "tests"
+    },
+    "tests/data/generator.py": {
+      "path": "tests/data/generator.py",
+      "full_path": "/home/user/databento-python/tests/data/generator.py",
+      "type": "text",
+      "size": 6823,
+      "folder": "tests/data"
+    },
+    "tests/data/__init__.py": {
+      "path": "tests/data/__init__.py",
+      "full_path": "/home/user/databento-python/tests/data/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "tests/data"
+    },
+    "tests/data/EQUS.MINI/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 252,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.bbo-1m.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.bbo-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.bbo-1m.dbn.zst",
+      "type": "binary",
+      "size": 224,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.definition.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 205,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 256,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 209,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 198,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.bbo-1s.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.bbo-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.bbo-1s.dbn.zst",
+      "type": "binary",
+      "size": 212,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 249,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 148,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/EQUS.MINI/test_data.trades.dbn.zst": {
+      "path": "tests/data/EQUS.MINI/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/EQUS.MINI/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 213,
+      "folder": "tests/data/EQUS.MINI"
+    },
+    "tests/data/LIVE/test_data.live.dbn.zst": {
+      "path": "tests/data/LIVE/test_data.live.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/LIVE/test_data.live.dbn.zst",
+      "type": "binary",
+      "size": 1099,
+      "folder": "tests/data/LIVE"
+    },
+    "tests/data/IFEU.IMPACT/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 216,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.bbo-1m.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.bbo-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.bbo-1m.dbn.zst",
+      "type": "binary",
+      "size": 306,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.mbo.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.mbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.mbo.dbn.zst",
+      "type": "binary",
+      "size": 222,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.mbp-10.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.mbp-10.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.mbp-10.dbn.zst",
+      "type": "binary",
+      "size": 258,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.definition.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 265,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.statistics.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.statistics.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.statistics.dbn.zst",
+      "type": "binary",
+      "size": 234,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 215,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 240,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 237,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.bbo-1s.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.bbo-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.bbo-1s.dbn.zst",
+      "type": "binary",
+      "size": 310,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 261,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 165,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/IFEU.IMPACT/test_data.trades.dbn.zst": {
+      "path": "tests/data/IFEU.IMPACT/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/IFEU.IMPACT/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 203,
+      "folder": "tests/data/IFEU.IMPACT"
+    },
+    "tests/data/OPRA.PILLAR/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 223,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.definition.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 265,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.statistics.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.statistics.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.statistics.dbn.zst",
+      "type": "binary",
+      "size": 195,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 276,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 231,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 216,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.cbbo-1m.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.cbbo-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.cbbo-1m.dbn.zst",
+      "type": "binary",
+      "size": 294,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.cbbo-1s.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.cbbo-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.cbbo-1s.dbn.zst",
+      "type": "binary",
+      "size": 297,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 244,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 234,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/OPRA.PILLAR/test_data.trades.dbn.zst": {
+      "path": "tests/data/OPRA.PILLAR/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/OPRA.PILLAR/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 241,
+      "folder": "tests/data/OPRA.PILLAR"
+    },
+    "tests/data/NDEX.IMPACT/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 279,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.bbo-1m.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.bbo-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.bbo-1m.dbn.zst",
+      "type": "binary",
+      "size": 341,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.mbo.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.mbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.mbo.dbn.zst",
+      "type": "binary",
+      "size": 242,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.mbp-10.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.mbp-10.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.mbp-10.dbn.zst",
+      "type": "binary",
+      "size": 354,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.definition.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 268,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.statistics.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.statistics.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.statistics.dbn.zst",
+      "type": "binary",
+      "size": 228,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 246,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 224,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 214,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.bbo-1s.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.bbo-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.bbo-1s.dbn.zst",
+      "type": "binary",
+      "size": 258,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 267,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 164,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/NDEX.IMPACT/test_data.trades.dbn.zst": {
+      "path": "tests/data/NDEX.IMPACT/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/NDEX.IMPACT/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 209,
+      "folder": "tests/data/NDEX.IMPACT"
+    },
+    "tests/data/GLBX.MDP3/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 256,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.bbo-1m.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.bbo-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.bbo-1m.dbn.zst",
+      "type": "binary",
+      "size": 299,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.mbo.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.mbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.mbo.dbn.zst",
+      "type": "binary",
+      "size": 191,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.mbp-10.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.mbp-10.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.mbp-10.dbn.zst",
+      "type": "binary",
+      "size": 422,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.status.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.status.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.status.dbn.zst",
+      "type": "binary",
+      "size": 188,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.definition.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 288,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.statistics.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.statistics.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.statistics.dbn.zst",
+      "type": "binary",
+      "size": 224,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 256,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 214,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 169,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.bbo-1s.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.bbo-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.bbo-1s.dbn.zst",
+      "type": "binary",
+      "size": 257,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 260,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 146,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/GLBX.MDP3/test_data.trades.dbn.zst": {
+      "path": "tests/data/GLBX.MDP3/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/GLBX.MDP3/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 217,
+      "folder": "tests/data/GLBX.MDP3"
+    },
+    "tests/data/REFERENCE/test_data.adjustment-factors.jsonl": {
+      "path": "tests/data/REFERENCE/test_data.adjustment-factors.jsonl",
+      "full_path": "/home/user/databento-python/tests/data/REFERENCE/test_data.adjustment-factors.jsonl",
+      "type": "text",
+      "size": 1250,
+      "folder": "tests/data/REFERENCE"
+    },
+    "tests/data/REFERENCE/test_data.corporate-actions-pit.jsonl": {
+      "path": "tests/data/REFERENCE/test_data.corporate-actions-pit.jsonl",
+      "full_path": "/home/user/databento-python/tests/data/REFERENCE/test_data.corporate-actions-pit.jsonl",
+      "type": "text",
+      "size": 5224,
+      "folder": "tests/data/REFERENCE"
+    },
+    "tests/data/REFERENCE/test_data.corporate-actions.jsonl": {
+      "path": "tests/data/REFERENCE/test_data.corporate-actions.jsonl",
+      "full_path": "/home/user/databento-python/tests/data/REFERENCE/test_data.corporate-actions.jsonl",
+      "type": "text",
+      "size": 5230,
+      "folder": "tests/data/REFERENCE"
+    },
+    "tests/data/REFERENCE/test_data.security-master.jsonl": {
+      "path": "tests/data/REFERENCE/test_data.security-master.jsonl",
+      "full_path": "/home/user/databento-python/tests/data/REFERENCE/test_data.security-master.jsonl",
+      "type": "text",
+      "size": 2426,
+      "folder": "tests/data/REFERENCE"
+    },
+    "tests/data/XNAS.ITCH/test_data.mbp-1.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.mbp-1.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.mbp-1.dbn.zst",
+      "type": "binary",
+      "size": 270,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.mbo.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.mbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.mbo.dbn.zst",
+      "type": "binary",
+      "size": 249,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.mbp-10.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.mbp-10.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.mbp-10.dbn.zst",
+      "type": "binary",
+      "size": 291,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.definition.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.definition.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.definition.dbn.zst",
+      "type": "binary",
+      "size": 223,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.tbbo.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.tbbo.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.tbbo.dbn.zst",
+      "type": "binary",
+      "size": 270,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1m.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.ohlcv-1m.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.ohlcv-1m.dbn.zst",
+      "type": "binary",
+      "size": 187,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1s.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.ohlcv-1s.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.ohlcv-1s.dbn.zst",
+      "type": "binary",
+      "size": 169,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1h.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.ohlcv-1h.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.ohlcv-1h.dbn.zst",
+      "type": "binary",
+      "size": 239,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1d.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.ohlcv-1d.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.ohlcv-1d.dbn.zst",
+      "type": "binary",
+      "size": 149,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.imbalance.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.imbalance.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.imbalance.dbn.zst",
+      "type": "binary",
+      "size": 222,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/data/XNAS.ITCH/test_data.trades.dbn.zst": {
+      "path": "tests/data/XNAS.ITCH/test_data.trades.dbn.zst",
+      "full_path": "/home/user/databento-python/tests/data/XNAS.ITCH/test_data.trades.dbn.zst",
+      "type": "binary",
+      "size": 229,
+      "folder": "tests/data/XNAS.ITCH"
+    },
+    "tests/mockliveserver/server.py": {
+      "path": "tests/mockliveserver/server.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/server.py",
+      "type": "text",
+      "size": 10517,
+      "folder": "tests/mockliveserver"
+    },
+    "tests/mockliveserver/controller.py": {
+      "path": "tests/mockliveserver/controller.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/controller.py",
+      "type": "text",
+      "size": 5520,
+      "folder": "tests/mockliveserver"
+    },
+    "tests/mockliveserver/__main__.py": {
+      "path": "tests/mockliveserver/__main__.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/__main__.py",
+      "type": "text",
+      "size": 2949,
+      "folder": "tests/mockliveserver"
+    },
+    "tests/mockliveserver/__init__.py": {
+      "path": "tests/mockliveserver/__init__.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "tests/mockliveserver"
+    },
+    "tests/mockliveserver/fixture.py": {
+      "path": "tests/mockliveserver/fixture.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/fixture.py",
+      "type": "text",
+      "size": 6661,
+      "folder": "tests/mockliveserver"
+    },
+    "tests/mockliveserver/source.py": {
+      "path": "tests/mockliveserver/source.py",
+      "full_path": "/home/user/databento-python/tests/mockliveserver/source.py",
+      "type": "text",
+      "size": 1191,
+      "folder": "tests/mockliveserver"
+    },
+    ".github/PULL_REQUEST_TEMPLATE.md": {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "full_path": "/home/user/databento-python/.github/PULL_REQUEST_TEMPLATE.md",
+      "type": "text",
+      "size": 1337,
+      "folder": ".github"
+    },
+    ".github/ISSUE_TEMPLATE.md": {
+      "path": ".github/ISSUE_TEMPLATE.md",
+      "full_path": "/home/user/databento-python/.github/ISSUE_TEMPLATE.md",
+      "type": "text",
+      "size": 166,
+      "folder": ".github"
+    },
+    ".github/workflows/test.yml": {
+      "path": ".github/workflows/test.yml",
+      "full_path": "/home/user/databento-python/.github/workflows/test.yml",
+      "type": "text",
+      "size": 1032,
+      "folder": ".github/workflows"
+    },
+    ".github/workflows/release.yml": {
+      "path": ".github/workflows/release.yml",
+      "full_path": "/home/user/databento-python/.github/workflows/release.yml",
+      "type": "text",
+      "size": 1249,
+      "folder": ".github/workflows"
+    },
+    "databento/py.typed": {
+      "path": "databento/py.typed",
+      "full_path": "/home/user/databento-python/databento/py.typed",
+      "type": "text",
+      "size": 0,
+      "folder": "databento"
+    },
+    "databento/__init__.py": {
+      "path": "databento/__init__.py",
+      "full_path": "/home/user/databento-python/databento/__init__.py",
+      "type": "text",
+      "size": 4961,
+      "folder": "databento"
+    },
+    "databento/version.py": {
+      "path": "databento/version.py",
+      "full_path": "/home/user/databento-python/databento/version.py",
+      "type": "text",
+      "size": 23,
+      "folder": "databento"
+    },
+    "databento/live/gateway.py": {
+      "path": "databento/live/gateway.py",
+      "full_path": "/home/user/databento-python/databento/live/gateway.py",
+      "type": "text",
+      "size": 5504,
+      "folder": "databento/live"
+    },
+    "databento/live/protocol.py": {
+      "path": "databento/live/protocol.py",
+      "full_path": "/home/user/databento-python/databento/live/protocol.py",
+      "type": "text",
+      "size": 14920,
+      "folder": "databento/live"
+    },
+    "databento/live/client.py": {
+      "path": "databento/live/client.py",
+      "full_path": "/home/user/databento-python/databento/live/client.py",
+      "type": "text",
+      "size": 23337,
+      "folder": "databento/live"
+    },
+    "databento/live/__init__.py": {
+      "path": "databento/live/__init__.py",
+      "full_path": "/home/user/databento-python/databento/live/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "databento/live"
+    },
+    "databento/live/session.py": {
+      "path": "databento/live/session.py",
+      "full_path": "/home/user/databento-python/databento/live/session.py",
+      "type": "text",
+      "size": 22981,
+      "folder": "databento/live"
+    },
+    "databento/historical/client.py": {
+      "path": "databento/historical/client.py",
+      "full_path": "/home/user/databento-python/databento/historical/client.py",
+      "type": "text",
+      "size": 2372,
+      "folder": "databento/historical"
+    },
+    "databento/historical/__init__.py": {
+      "path": "databento/historical/__init__.py",
+      "full_path": "/home/user/databento-python/databento/historical/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "databento/historical"
+    },
+    "databento/historical/api/symbology.py": {
+      "path": "databento/historical/api/symbology.py",
+      "full_path": "/home/user/databento-python/databento/historical/api/symbology.py",
+      "type": "text",
+      "size": 3003,
+      "folder": "databento/historical/api"
+    },
+    "databento/historical/api/__init__.py": {
+      "path": "databento/historical/api/__init__.py",
+      "full_path": "/home/user/databento-python/databento/historical/api/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "databento/historical/api"
+    },
+    "databento/historical/api/timeseries.py": {
+      "path": "databento/historical/api/timeseries.py",
+      "full_path": "/home/user/databento-python/databento/historical/api/timeseries.py",
+      "type": "text",
+      "size": 10001,
+      "folder": "databento/historical/api"
+    },
+    "databento/historical/api/batch.py": {
+      "path": "databento/historical/api/batch.py",
+      "full_path": "/home/user/databento-python/databento/historical/api/batch.py",
+      "type": "text",
+      "size": 26481,
+      "folder": "databento/historical/api"
+    },
+    "databento/historical/api/metadata.py": {
+      "path": "databento/historical/api/metadata.py",
+      "full_path": "/home/user/databento-python/databento/historical/api/metadata.py",
+      "type": "text",
+      "size": 17254,
+      "folder": "databento/historical/api"
+    },
+    "databento/reference/client.py": {
+      "path": "databento/reference/client.py",
+      "full_path": "/home/user/databento-python/databento/reference/client.py",
+      "type": "text",
+      "size": 2300,
+      "folder": "databento/reference"
+    },
+    "databento/reference/__init__.py": {
+      "path": "databento/reference/__init__.py",
+      "full_path": "/home/user/databento-python/databento/reference/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "databento/reference"
+    },
+    "databento/reference/api/adjustment.py": {
+      "path": "databento/reference/api/adjustment.py",
+      "full_path": "/home/user/databento-python/databento/reference/api/adjustment.py",
+      "type": "text",
+      "size": 5116,
+      "folder": "databento/reference/api"
+    },
+    "databento/reference/api/corporate.py": {
+      "path": "databento/reference/api/corporate.py",
+      "full_path": "/home/user/databento-python/databento/reference/api/corporate.py",
+      "type": "text",
+      "size": 8379,
+      "folder": "databento/reference/api"
+    },
+    "databento/reference/api/__init__.py": {
+      "path": "databento/reference/api/__init__.py",
+      "full_path": "/home/user/databento-python/databento/reference/api/__init__.py",
+      "type": "text",
+      "size": 0,
+      "folder": "databento/reference/api"
+    },
+    "databento/reference/api/security.py": {
+      "path": "databento/reference/api/security.py",
+      "full_path": "/home/user/databento-python/databento/reference/api/security.py",
+      "type": "text",
+      "size": 8407,
+      "folder": "databento/reference/api"
+    },
+    "databento/common/parsing.py": {
+      "path": "databento/common/parsing.py",
+      "full_path": "/home/user/databento-python/databento/common/parsing.py",
+      "type": "text",
+      "size": 11698,
+      "folder": "databento/common"
+    },
+    "databento/common/dbnstore.py": {
+      "path": "databento/common/dbnstore.py",
+      "full_path": "/home/user/databento-python/databento/common/dbnstore.py",
+      "type": "text",
+      "size": 46077,
+      "folder": "databento/common"
+    },
+    "databento/common/enums.py": {
+      "path": "databento/common/enums.py",
+      "full_path": "/home/user/databento-python/databento/common/enums.py",
+      "type": "text",
+      "size": 6133,
+      "folder": "databento/common"
+    },
+    "databento/common/cram.py": {
+      "path": "databento/common/cram.py",
+      "full_path": "/home/user/databento-python/databento/common/cram.py",
+      "type": "text",
+      "size": 1442,
+      "folder": "databento/common"
+    },
+    "databento/common/system.py": {
+      "path": "databento/common/system.py",
+      "full_path": "/home/user/databento-python/databento/common/system.py",
+      "type": "text",
+      "size": 473,
+      "folder": "databento/common"
+    },
+    "databento/common/iterator.py": {
+      "path": "databento/common/iterator.py",
+      "full_path": "/home/user/databento-python/databento/common/iterator.py",
+      "type": "text",
+      "size": 680,
+      "folder": "databento/common"
+    },
+    "databento/common/error.py": {
+      "path": "databento/common/error.py",
+      "full_path": "/home/user/databento-python/databento/common/error.py",
+      "type": "text",
+      "size": 3477,
+      "folder": "databento/common"
+    },
+    "databento/common/constants.py": {
+      "path": "databento/common/constants.py",
+      "full_path": "/home/user/databento-python/databento/common/constants.py",
+      "type": "text",
+      "size": 3985,
+      "folder": "databento/common"
+    },
+    "databento/common/bentologging.py": {
+      "path": "databento/common/bentologging.py",
+      "full_path": "/home/user/databento-python/databento/common/bentologging.py",
+      "type": "text",
+      "size": 912,
+      "folder": "databento/common"
+    },
+    "databento/common/symbology.py": {
+      "path": "databento/common/symbology.py",
+      "full_path": "/home/user/databento-python/databento/common/symbology.py",
+      "type": "text",
+      "size": 17594,
+      "folder": "databento/common"
+    },
+    "databento/common/__init__.py": {
+      "path": "databento/common/__init__.py",
+      "full_path": "/home/user/databento-python/databento/common/__init__.py",
+      "type": "text",
+      "size": 16,
+      "folder": "databento/common"
+    },
+    "databento/common/validation.py": {
+      "path": "databento/common/validation.py",
+      "full_path": "/home/user/databento-python/databento/common/validation.py",
+      "type": "text",
+      "size": 7308,
+      "folder": "databento/common"
+    },
+    "databento/common/publishers.py": {
+      "path": "databento/common/publishers.py",
+      "full_path": "/home/user/databento-python/databento/common/publishers.py",
+      "type": "text",
+      "size": 76336,
+      "folder": "databento/common"
+    },
+    "databento/common/types.py": {
+      "path": "databento/common/types.py",
+      "full_path": "/home/user/databento-python/databento/common/types.py",
+      "type": "text",
+      "size": 2076,
+      "folder": "databento/common"
+    },
+    "databento/common/http.py": {
+      "path": "databento/common/http.py",
+      "full_path": "/home/user/databento-python/databento/common/http.py",
+      "type": "text",
+      "size": 9395,
+      "folder": "databento/common"
+    },
+    "scripts/lint.sh": {
+      "path": "scripts/lint.sh",
+      "full_path": "/home/user/databento-python/scripts/lint.sh",
+      "type": "text",
+      "size": 85,
+      "folder": "scripts"
+    },
+    "scripts/build.sh": {
+      "path": "scripts/build.sh",
+      "full_path": "/home/user/databento-python/scripts/build.sh",
+      "type": "text",
+      "size": 73,
+      "folder": "scripts"
+    },
+    "scripts/test.sh": {
+      "path": "scripts/test.sh",
+      "full_path": "/home/user/databento-python/scripts/test.sh",
+      "type": "text",
+      "size": 49,
+      "folder": "scripts"
+    },
+    "notebooks/quickstart.ipynb": {
+      "path": "notebooks/quickstart.ipynb",
+      "full_path": "/home/user/databento-python/notebooks/quickstart.ipynb",
+      "type": "text",
+      "size": 73834,
+      "folder": "notebooks"
+    }
+  },
+  "checksums": {
+    "LICENSE_kw.md": "bc1486eb39acb6c58850efb84f05044ff9871636a7075fa59c98528baf02062a",
+    "generate_repo_book.py_kw.md": "aa28168d41f9654c725649e6d292637bd0e83d34d93361f04f84ac638fe7066e",
+    "index.md": "cddceca4b5ebc1ace217d39cdf4dbea73d4fbd2f65d682c79936caaa92fe618d",
+    "verification_report.md": "75ea740853aced58a971a9122e97bb8098e661b487b7097e1415caa40a56a6f4",
+    "generate_repo_book.py_docs.md": "3d83096a8d82973b37f93e544982166ca5553ed55b06c89fb0dfa4663816353a",
+    "CONTRIBUTING.md_kw.md": "69d4013c81b46aed5aa5b6bd0317630af946f53f54f6752179716d06638bc046",
+    "LICENSE_docs.md": "6691eceadcaf20c0cf3da10372bb7dee17bf801d4c0b9d6c2cb8ef87759ff1a9",
+    "CHANGELOG.md_kw.md": "4e43394cbe4443b2ec59d41efda9afe296ab8e698f393456dee869ca58daa654",
+    "pyproject.toml_kw.md": "0bfbd1f07e52edb50868ea7c22c92f8d50433147f081cb10e01815e453b76604",
+    "CODE_OF_CONDUCT.md_kw.md": "25339905e2fc3890845ee03a5523b569dcddda8a222048c862a387c33fa0a0a8",
+    "comprehensive_book.md": "c4c4fbfe559acee92a260112304aefe87841f903aa0d726dfb6acbc7723d4ebe",
+    "pyproject.toml_docs.md": "74136e506e7ef8f1b76978d716c65a6096261658fbc84f398fe8ebe83f68921d",
+    "CODE_OF_CONDUCT.md_docs.md": "c888209b2f8782101f27b56d6510905b3317bc2915cebad311454871a14cb14a",
+    "CONTRIBUTING.md_docs.md": "70cb6679452eaf83d37d343e5e190f71a740782739641eff0be7a23b73789457",
+    "CHANGELOG.md_docs.md": "914b5a045c9228466747c667775613e52ca1bd5a1568344f65084d0e298ea2dd",
+    "sub.md": "38d0853d4513ea06a5dd4c772168ae25254ae1ef46197e07f39aa6a6a73a9eb4",
+    "keywords.md": "5c08d6db58511b194b6552061f7d9515b211776fc4207a8887b3fb8eeb7e377d",
+    "doc.md": "517a57267469981943e832c057fb41684cbe133fa2a2c21c7ddf8391f5b5e413",
+    "README.md_docs.md": "ff06e7affdc5109e0dbd726c654429bca9982a3ec479303ea9d1965ca9ea43dc",
+    "README.md_kw.md": "bfd6ddd2d29b8d7f8fffde98c7d736167666de98b744550e6ac7b62e7894399d",
+    "examples/reference_security_master_get_last.py_docs.md": "6c16248da1bc345635ed7f17d6184783bfbf0b88f2b7a460b693b2dc771b4a2f",
+    "examples/live_smoke_test.py_docs.md": "3fb5dace15673aed0a771321d121ed4fee34aca0aff76745c0e4d21303cc2652",
+    "examples/historical_metadata_get_dataset_condition.py_kw.md": "f244d1b04e600c288802fc11d98d67171e4ed312ad5e0769271473fb058f5e20",
+    "examples/reference_corporate_actions.py_docs.md": "8175e1dca94f8c1651c97a7e1515fffbe57406dfa8d0b87b3245d91f2aa5a00c",
+    "examples/reference_adjustment_factors.py_docs.md": "92930933ebffac1513db7f3ded4e654216df2ed24b4586e14bdca5b6687ece96",
+    "examples/historical_batch_list_jobs.py_docs.md": "6239ae8ff9888d72665c8329bb7e72632ad16aa5d74397ee590547e11f8e4ba1",
+    "examples/historical_batch_submit_job.py_docs.md": "8fef2c7f3e9ac5cd1ebaedc17692289b99395828e0b40dd2490bcf94bcf59927",
+    "examples/index.md": "a07c7de9043012c36154465f8e51fea5f59c83d7fd2f5ef3a5a79896751762fb",
+    "examples/historical_timeseries_to_df.py_docs.md": "c06101d2a6ca331225f6b6bd70deaf899cf7735645dabd7b00b8f927d9b4e0f5",
+    "examples/historical_batch_download.py_kw.md": "c6516379b3ca309101311eb5932b119508a914e4c62397e6551fe606dcbabdc9",
+    "examples/reference_security_master_get_range.py_docs.md": "e269ded765311f16c814fbdbc2bf10fca772792ec786882383e0b1a58e17d564",
+    "examples/historical_timeseries_from_file.py_kw.md": "fe07a4a334119e8abc953681feaf070c48080f9ea38bd3118b25403d4f8ea03e",
+    "examples/historical_batch_download.py_docs.md": "34ed7d03bc983a4d49079a69101f28fdea238d86fa76d8dbc074aed86f3b7f32",
+    "examples/historical_metadata_get_dataset_range.py_docs.md": "79403f860d6c47c1a97dc1fac54f70a6d76b1829c05f6e82e57ce31a76d00f47",
+    "examples/historical_metadata_get_cost.py_kw.md": "2a484186afc6d650e75a965c3a16f1fb024069778e38238aed982a00565a99e3",
+    "examples/historical_metadata.py_docs.md": "bb71f2392ae9d80da4900bb2470811963d4552add572dd0314d46d6aba721095",
+    "examples/historical_symbology_resolve.py_kw.md": "71e5092dee9717800260f18ee1794ae9afe17379520fb928d08bedef9b3a3c7a",
+    "examples/historical_timeseries_async.py_kw.md": "40c9defc162ed3aca49fd29d03cbe74081553548e392c57310db7902c4f02ce0",
+    "examples/reference_security_master_get_last.py_kw.md": "22a693b54a2259ff58467e127a70565793542da918b6d46710dc489cd406d16f",
+    "examples/historical_timeseries_from_file.py_docs.md": "03251fd431a882c11caee77db1b35f4d1e23f60fa0eba57789f45a8f39594b3d",
+    "examples/historical_metadata_list_unit_price.py_kw.md": "98c01ac4f7f82b40902b72d59ae89ad1ce515205716e5a86b15bf32b43b6dc96",
+    "examples/historical_timeseries_disk_io.py_kw.md": "e319481f2419ff4b7d414c33a02bd866239cf7ff85f08a8c4ee27068c7d95bc4",
+    "examples/historical_timeseries_to_file.py_docs.md": "ccabc2a1ff239c9ad084247aff7ede64b861b7363d71736647278a477d57c326",
+    "examples/historical_batch_submit_job.py_kw.md": "39c9409f0c4292227e8e975e6c3d6c5ae4b3ec7b1bef7c553a640f7ac1fdb29c",
+    "examples/historical_metadata_get_cost.py_docs.md": "8b700d69252601e1f26858c52060711c5399bc082ebfa34c52ce4911591db732",
+    "examples/historical_metadata_list_unit_price.py_docs.md": "0cd0a2320c565fb8fd821f3c8bf6013e1e1f532635cb02bb56df2b46d0b82e3a",
+    "examples/historical_timeseries_disk_io.py_docs.md": "b6bf6112691b5cc6c0e56b81e4a211143450971ef294130008f887e6d89fc47c",
+    "examples/historical_timeseries_to_ndarray.py_kw.md": "7cd3a4316801322ee4293cca4925354900036b3f6ad4482327c385341cb6e484",
+    "examples/historical_timeseries_to_ndarray.py_docs.md": "4a9f8adad1bd2c1c7091f8238fb6ecbfe18c327f2c22290b31c88f7262c80450",
+    "examples/historical_timeseries_async.py_docs.md": "7a4cbc329ca00da77e4e12f0f74acc9d3e28517ad6033f92625b049529894ff0",
+    "examples/historical_batch_download_async.py_kw.md": "ed3ebf138af4b77b3b8f5cfc4691a0f164dae6f05728773aa0fcc72f3ee7f116",
+    "examples/historical_timeseries_to_file.py_kw.md": "e01c6236a337d6b8ab2a8fbb17548bf742a610b00f244e808391f76ff8873117",
+    "examples/historical_metadata_get_record_count.py_docs.md": "9fc7340c92a503c9776668533a8481813ac09664b6850b3a91dad3a19ea5405e",
+    "examples/historical_batch_download_async.py_docs.md": "d02dd77529f7977f54ff7ca8f38aa31e46c93a7cb873a13e39f4039f10c69a02",
+    "examples/historical_metadata_get_billable_size.py_kw.md": "1ccf264c887107674511c4f8013cea04168bd8a76530696e6e1958ae327e12ae",
+    "examples/historical_batch_list_files.py_kw.md": "4e1258053fa6175c15430f69dfd7bda6c6e3b2720a3314ccfbc96b9dc709adb2",
+    "examples/historical_batch_list_jobs.py_kw.md": "44694f28b4b64e2dd6b6fafc19369f0285becf80681ae70234a9d2c82d64f7d1",
+    "examples/live_smoke_test.py_kw.md": "e954112db695987a8c4f802b4c49910b23541a4db671f4de44d4eb362f77739e",
+    "examples/historical_metadata_get_dataset_condition.py_docs.md": "13a77706e51d61953fb21de33e13b28fa7d76a63ab6c4c698173a854bf8f0991",
+    "examples/historical_metadata.py_kw.md": "5f98285a9ca43723da8f914942a82df31c8482f71216c160d6d970d1bc00613c",
+    "examples/historical_batch_list_files.py_docs.md": "bc391098fb321f6a23555d752f04747527d73fb8d2970f51b653140b4a1af382",
+    "examples/sub.md": "ec9ea991f3f81363854aee767cb1f249014dc5b3973f6854a9e4ce0d651fa648",
+    "examples/reference_corporate_actions.py_kw.md": "b42b0f0176c6e7ed0ce297a90177ff750839383502a16f0e9306b66d6c4820f5",
+    "examples/historical_timeseries_to_df.py_kw.md": "e42cdb1c29994097e1aa76e39fee6e083280a818deb580d02abee4fc1f1c17a5",
+    "examples/historical_symbology_resolve.py_docs.md": "c489842245baaf26d8fab63597282ff838d2bd7cd028916d9a221cd811141fbf",
+    "examples/historical_metadata_get_billable_size.py_docs.md": "d15050afd963960ae03981a1ca8611e6a30a0824b33f7148d8e2d8b4db477ed4",
+    "examples/reference_adjustment_factors.py_kw.md": "26acc2ba605edc7f281ce465d4a43a912a40cac5e3fa3a9e0311deb47b10344b",
+    "examples/reference_security_master_get_range.py_kw.md": "761735f1a5cbc1d462b6b6f519b08743a72a442447dec88ac86c1eea56decb1e",
+    "examples/historical_metadata_get_dataset_range.py_kw.md": "aae91a0ac45ae849dd649866a7ff8e93392f13942bb9afa1b6636521df455337",
+    "examples/doc.md": "b911dcc882f927997aced976e1487d8e130acee51463a9bfc29a1d0eeeb2fff5",
+    "examples/historical_timeseries_replay.py_kw.md": "53b16ecfeeccf8cb7a992d06adac9924165da401a15c25542e8b5120f9b74e2d",
+    "examples/historical_metadata_get_record_count.py_kw.md": "a5a0bc787a548554dbcf3b1f3c951cd14569d4a111acd54c16175c71135e3401",
+    "examples/historical_timeseries_replay.py_docs.md": "e7d968d972cc922406627dfcb9cac7f395328348dc898fc2b400ff4852ae71d9",
+    "tests/test_historical_batch.py_kw.md": "17507f969e1ff7cc17c5ca997ce699fb788835c746f15d1271e696137885176e",
+    "tests/test_common_iterator.py_kw.md": "25f67ffd3b4c56df4d95efe0bd0931a8518fe37fe2d4d95bb111a2414f3561af",
+    "tests/test_common_parsing.py_kw.md": "beae512f5f827295af27c4a775fd1d23accb5a69d4dc964e9a2819ee94fad538",
+    "tests/test_common_validation.py_docs.md": "aef7c0ec611e5bde1186963a2f99fb896bee8fdba9e1cf07ab571466c82d6bec",
+    "tests/test_historical_warnings.py_kw.md": "dd23ed428036f75f9604760077ffe58f3c5cb2876f521e310f411b7d7746a826",
+    "tests/test_live_protocol.py_docs.md": "aee24c9c840ccee75875a82af2546e646c1a8ce67523ef1b4f4f5b0740dc93e2",
+    "tests/test_historical_client.py_kw.md": "30f8b349ab891868ca04f0243ee21efccfb49273107d38ec8a23bf7c66052a1d",
+    "tests/test_common_validation.py_kw.md": "97dc8c582512f5400f81b7a4303bfffbfac8e59459a9b54f40590ec967e782bd",
+    "tests/conftest.py_kw.md": "753eefbc0081708701b1ecf7af872499da633051bc0573b3f06173f5d856c778",
+    "tests/test_reference_adjustment.py_docs.md": "77ab3ab24af5fa81afa6ed3587c74aba7fa7e8f0ed6d45fce280ca6f0d1a9d63",
+    "tests/index.md": "653597c8a23637743701e9095910bade05830d45cd9a2ba78b059e538aa9f431",
+    "tests/test_reference_adjustment.py_kw.md": "458c82514fa3b0aec76d6c96f1856a74c9dd9befca4bce8e7fad88c11a9c2b31",
+    "tests/test_live_client.py_docs.md": "6e5a6ab15faf0446a719ee198d34ad569a09d60a4f5c7d3abe534be201efde13",
+    "tests/test_live_client_reconnect.py_docs.md": "2f9d8e09133748cf49e569b768cf67e68b1c95abb4617d33318e83e897fcf758",
+    "tests/test_historical_timeseries.py_kw.md": "77f1ed572a7cd86ba95193e0843384df7c16084e614feaf582f4c3d33dbabb43",
+    "tests/test_historical_metadata.py_kw.md": "944b02a394aa1bee013a1971731d376ac60beff5ebd84729dbc8c0b480ad154d",
+    "tests/test_historical_data.py_docs.md": "22e8c09bf9cc6466aef9e5e81a7105f1a5f9b1d1d7c5a676f3b1f31b90da1832",
+    "tests/test_common_enums.py_kw.md": "af72857e7ca1972b57c9d805246695e311a0e56a9a409ee14c6f6621c3c3275b",
+    "tests/test_common_cram.py_kw.md": "a0bedd5df8c192d1712ab3a8e9ffb6e5d3492aba4a2596c777c78c9b2f86d0bb",
+    "tests/test_common_cram.py_docs.md": "76e97b0aac6724964573db5e4ab9f68a0be564f2d26c18efd3e7e76e068421ec",
+    "tests/test_bento_data_source.py_kw.md": "a0a38827890101f09cbd0f10edec9e51b5416343036d5f634ab771fd76f175fb",
+    "tests/test_common_symbology.py_docs.md": "85e7b3efa8f25acbdf01b4251c724b9c21e61a9ddccda0bbfddfc0b2c5d862da",
+    "tests/test_live_client.py_kw.md": "9e4611126c3ce9b8a84eeda3feb4c19daeca8760c8d41f113522f5d0c33abb8b",
+    "tests/test_bento_compression.py_kw.md": "81cca268475da4491f32be945cc2b60be90f6ed057f79992c2627e8be705d24c",
+    "tests/test_common_symbology.py_kw.md": "c21004b2027748e068a67995f4ece8f1219d5c4584e7ac4938b28b36bbb67744",
+    "tests/test_historical_data.py_kw.md": "b31aea7c3beb4eaceec2c1e26a9cd1332df8625c131424229147846f1795623e",
+    "tests/test_live_protocol.py_kw.md": "c196207d387de785f36258277f984ef599ee44c24f3bdfd0b7cc10fc1182a093",
+    "tests/test_reference_security.py_kw.md": "f1fc60ab6ee5b83d9442ccacaa81b3c564a24512d2cfdd79611acc30602c2a2e",
+    "tests/test_historical_warnings.py_docs.md": "a6662de34b42b9c4ae6eaf3d23123b5ab99700b45db6cf13ac03ef0deb4c2ab7",
+    "tests/test_bento_data_source.py_docs.md": "0f301efee6c7a96bb9ae193510129221b8523b6dab48e33a518db27a80972200",
+    "tests/test_historical_metadata.py_docs.md": "699e4565111333999785793131b6ec04393f83a888f92ccd311d0cd6466f55c9",
+    "tests/test_reference_security.py_docs.md": "f14bb9f97b9c0ee1aeadd58889852dfc8d6b9a368c35bbef4ed40244685ed3de",
+    "tests/test_live_session.py_docs.md": "c51d8a3add9aa1b855d3c3b38d2f0fe56eeaf9c2504d8f44dd57f673ad470ee0",
+    "tests/test_common_iterator.py_docs.md": "2b35fafe080ae97a795ade4b31a21c438fb3a0e6394614159bc7883957bd766f",
+    "tests/test_reference_corporate.py_docs.md": "46bcf1fc93819755b77dc12332f366eee62a834f99d9fce601ba2cbf66187ccc",
+    "tests/test_common_enums.py_docs.md": "cf07423222734aaa2674c8bd68abe0cfbe8675da62eeb443f7928e4c66fb43a7",
+    "tests/test_historical_error.py_kw.md": "c95ecedbc166f0a54e62f0643902eaf2202562b57a8dac5a1f73229448dff46c",
+    "tests/test_historical_bento.py_kw.md": "34a663765c62755d4e6fc2ffdeeb6e62c572e0c9d216655e917d4a26e3c4132d",
+    "tests/test_live_client_reconnect.py_kw.md": "df13cde2157e5b0a07fbde494f30ad7f6bbc7a26b07162db7345b1b15dee240a",
+    "tests/test_live_gateway_messages.py_kw.md": "d4031e6ed6cfb4332a91f29c1b2eca25d59b2abfcc033535d1846dc090c4d16a",
+    "tests/__init__.py_kw.md": "ded95dbf4f17a53b9f1d540c55368478e928200db1ac136c064be57d5d00e103",
+    "tests/sub.md": "77487cae52672af25a51a235a1d6200e251aa6ef7adf5a274c2d52e0c16e165b",
+    "tests/test_historical_error.py_docs.md": "9aaca0204416559e33443a56897030c1e120aa7d62387cfe78f739a65796da05",
+    "tests/conftest.py_docs.md": "ba536bd9598c71a04d9e8bdbdd663ff6441bb4a9d49cc30bffe4f91f48f0d2a0",
+    "tests/test_historical_batch.py_docs.md": "7bd0fbebd4287e13cc433b4adb84990c459941a9b73b286086ed34c497214cec",
+    "tests/test_historical_client.py_docs.md": "ee84f0f0ff9d99201dd4a4a511643dbc6d2eed7a9f7f60a2a05cb8ea7c70f85f",
+    "tests/test_historical_timeseries.py_docs.md": "cb8737e4af633b31a195814daac72b721055bbe8e904a67bb84fc4ad46d2a8a2",
+    "tests/test_historical_bento.py_docs.md": "d5b38185d72dc8a88d0b7e6f11b5c3bb57c011878e7e6a6e51ba3e9773a26df7",
+    "tests/__init__.py_docs.md": "55b9c7c81afdafc02610f1b2a41693edcf2576946b270cf48f282d3f4c5a1696",
+    "tests/doc.md": "cce9ce99db114c0618ee9ff274898ffdbb21e627033ec72817d902415db83140",
+    "tests/test_common_parsing.py_docs.md": "1a77331357be940451bca4e486ea69af35c61df648409e28762592e9e1ad0da1",
+    "tests/test_release.py_docs.md": "cf3be460cebf755ec0e1c55dda40bd2f62200b05840aabb210103d7919e98769",
+    "tests/test_reference_corporate.py_kw.md": "0dd05c957ff517874b174547768dcbb5d78048079223e2ec30bb569e3803cf75",
+    "tests/test_live_gateway_messages.py_docs.md": "afe33f45159a26eb19bff32c5b241c6820b1693aba90a53c380cb6552e98061b",
+    "tests/test_live_session.py_kw.md": "94a986a6b600600d188d45abe5e6e1719b76aee542c433686debaef2c49f22d6",
+    "tests/test_release.py_kw.md": "4a5b9762b3f0693ad18696a90742f96c541dbecd49cb0ef901e4f38279f5d709",
+    "tests/test_bento_compression.py_docs.md": "eb975580061baf18b908db28d0d9c43f9230c1081c04461c4fafdcf2db81647a",
+    "tests/data/index.md": "cff9514200b2f90a736659d344f5d01af6e6fb336bb4571074b89f3f983b0e0a",
+    "tests/data/generator.py_kw.md": "56f3fe13e96bebb70cdf83117870b856d3e36022b333cd2dea05eb58fbbf13f0",
+    "tests/data/generator.py_docs.md": "5335eb5579ac2ffcffcb2dc2d62b8cea3da7780d38108d1f9b22af1866790275",
+    "tests/data/__init__.py_kw.md": "593db14f2173df59f973c8c023e659eb292d2c5341714b224d895151e444908f",
+    "tests/data/sub.md": "bffe577bdb63fa7ba2a9772cc35cc428936c2e38d411dccae9213f72a23a155c",
+    "tests/data/__init__.py_docs.md": "815fdc259d7f875e1e88875947535e0d33d7f6ec7ef58a262e3b32495cd1d8f7",
+    "tests/data/doc.md": "ff743fea76a4f8597b07451f841b1f5a6e138a923d17eca3e9ac27424b267d4f",
+    "tests/data/EQUS.MINI/test_data.bbo-1m.dbn.zst_docs.md": "718a7a3996843cd15308e100f4692e14b3da66850d0f392f9aa4c736a3788dce",
+    "tests/data/EQUS.MINI/index.md": "4eff7a682bcac8c870d002b54410931ddf7d54d82708ebe1fbbd3bf4c02cbdf6",
+    "tests/data/EQUS.MINI/test_data.ohlcv-1m.dbn.zst_docs.md": "d66f13995973df292be337ed508af58c628a1480311fa7e3e43c4ce61b19758e",
+    "tests/data/EQUS.MINI/test_data.bbo-1s.dbn.zst_docs.md": "8fe8520040dc6ad2aa502a8aa6e806173b70001688255f64debbd4d865610481",
+    "tests/data/EQUS.MINI/test_data.mbp-1.dbn.zst_docs.md": "5644f285e2bc2934cb8eb0dc71a561a7e5e6df18eaf95575dae72a5dd95ddae4",
+    "tests/data/EQUS.MINI/test_data.ohlcv-1d.dbn.zst_docs.md": "4900932ec695220536f3296bf10c0902ae7c759100476bbaefa7d562dd859d76",
+    "tests/data/EQUS.MINI/sub.md": "a38953ecdfef1131e60857ad7cd0ba0085c2e0e062289cfed36bcc4d55fc71b9",
+    "tests/data/EQUS.MINI/test_data.ohlcv-1h.dbn.zst_docs.md": "3b4e19b17af04a9eb63589e2dfa84677ca6a619666e32b6d7dfb5099bb7969a8",
+    "tests/data/EQUS.MINI/test_data.trades.dbn.zst_docs.md": "7245a53035c49c5e2e8fa1444e4c968dbaf8966bb732e6209eee91c139f208ee",
+    "tests/data/EQUS.MINI/test_data.ohlcv-1s.dbn.zst_docs.md": "a9850dfb022d917e3bd95b5c611eb50e5e43df4a5633767365b49731cbba1748",
+    "tests/data/EQUS.MINI/test_data.tbbo.dbn.zst_docs.md": "57e707d4bcf684645fa0ed829d95eb5c0f063672664a1f943a08ba34da26e7e1",
+    "tests/data/EQUS.MINI/test_data.definition.dbn.zst_docs.md": "3ebccf3b1e0d8434adbeb5817d8e56c3b7b1d11c11303a46aa9d9d6672c904e0",
+    "tests/data/EQUS.MINI/doc.md": "cd83be5e7b50472c6093c0539051d37a6f0ee137fe5d7ea2a513a68f7469eb30",
+    "tests/data/LIVE/index.md": "c11ac18eab325a733ab93f02b04d61b98793d7465953e24852b3e97376dc40d6",
+    "tests/data/LIVE/test_data.live.dbn.zst_docs.md": "34217df1d911f0224cfa9f48cffba5f4ac1d1db6c358125241ad7fcbafbe22c1",
+    "tests/data/LIVE/sub.md": "c6be751cd158b78e619237a8c9950695199b526e237a8b9169a677647ec3ae76",
+    "tests/data/LIVE/doc.md": "029e4ad5dcd600dee2f10a0809b2b1d757ecdef169e72a42bd330ccf715979ad",
+    "tests/data/IFEU.IMPACT/test_data.bbo-1m.dbn.zst_docs.md": "c81a5ced1aaa941526897c664ac335bd0ca7886bf4547d675e55cea69a307d59",
+    "tests/data/IFEU.IMPACT/index.md": "3f252123d21089fcd056cffc5b7c7f75790e005c32409e3ffe662421358efcc5",
+    "tests/data/IFEU.IMPACT/test_data.mbp-10.dbn.zst_docs.md": "824af75e67332cf0e74d420bf20765516852d92022bf59b6c78a02193c1f864b",
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1m.dbn.zst_docs.md": "9778233ead8037b68f947462eef916fb73a1a5c45725776292c549e8ee9a64f4",
+    "tests/data/IFEU.IMPACT/test_data.bbo-1s.dbn.zst_docs.md": "279b020eb18c852a4dce4582622578c6ee70de5d31856eecdb2ec3e7fba3b21b",
+    "tests/data/IFEU.IMPACT/test_data.mbp-1.dbn.zst_docs.md": "fda22227cc9c5e91e99087a1026d08c815498ffaf889b230a8314ef385cdbba3",
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1d.dbn.zst_docs.md": "5311ace8ce6ba28214e156ff06cbb56a2866d7b72717c841dca95704f297c3d5",
+    "tests/data/IFEU.IMPACT/sub.md": "1ef6ebb1d774ced8be8535b67d17062b14174ba4ac8b7aab0bfebee6668e4d78",
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1h.dbn.zst_docs.md": "ad009e678cb15dfbcf3eff022a94dc73df5c23e92455e08c541e16c3215d0906",
+    "tests/data/IFEU.IMPACT/test_data.trades.dbn.zst_docs.md": "82913441331ce8a336e4603bd75c50a3deab6da814c7b0fb3f49d9dfbba6837a",
+    "tests/data/IFEU.IMPACT/test_data.mbo.dbn.zst_docs.md": "87060f0dae536d712787cbdbd637333d31ecb2b3142bee97b8173cafa63614b1",
+    "tests/data/IFEU.IMPACT/test_data.ohlcv-1s.dbn.zst_docs.md": "05e7d2b8c2759544de6437b4f2c9e39c2faf05b837fa2b32efe3ffae5a677972",
+    "tests/data/IFEU.IMPACT/test_data.tbbo.dbn.zst_docs.md": "7ccbce3cb51314c445f10da68c8430f9d398067f9b4547ccecff029b20eb274b",
+    "tests/data/IFEU.IMPACT/test_data.definition.dbn.zst_docs.md": "28048d96722894a3372c98f6f57fb473b43888c975ec2079bdee1d187b3ef8da",
+    "tests/data/IFEU.IMPACT/doc.md": "667fe968c7ba1eed42bd37e3ef126b701f627e64bae492a66d3648c2a7bcd087",
+    "tests/data/IFEU.IMPACT/test_data.statistics.dbn.zst_docs.md": "695c045274ec04739b91383023c37d7060f67fc9e515c487c3fae6888e027fbb",
+    "tests/data/OPRA.PILLAR/test_data.cbbo-1m.dbn.zst_docs.md": "74e8f1cb36e501ef7e4ebbe8710558075d2a3bb5d2afe8f6fa2400c94106e7bc",
+    "tests/data/OPRA.PILLAR/index.md": "cf360238e5be3ea0580bc0bcc3728b147a20588da96331c36caa8a4930951126",
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1m.dbn.zst_docs.md": "4111bd0acca8c2cbed4347c98a65d602dca52b6c204820d6eae57a4999a92071",
+    "tests/data/OPRA.PILLAR/test_data.mbp-1.dbn.zst_docs.md": "794d37f5041d14ae496889ced5034725d1e0ba23dccc1335f3426c9d7f26e980",
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1d.dbn.zst_docs.md": "35cd262f2f091c2e065857666fc594a75b687cee9c9980e7b55b5904fe09e5fa",
+    "tests/data/OPRA.PILLAR/sub.md": "d5a8fd00bcd2b5fbf25616df1b8f35a222404b99d98677662b477c02407df9e3",
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1h.dbn.zst_docs.md": "368664e1372f297c06c1590c1824090aa6a9c588ce029f46aa7e74c27be7591a",
+    "tests/data/OPRA.PILLAR/test_data.trades.dbn.zst_docs.md": "a3ad5dc7320fcd7d502df7438de596ba92874afc0596744c19bb558a3775528a",
+    "tests/data/OPRA.PILLAR/test_data.ohlcv-1s.dbn.zst_docs.md": "f1484bac28b5f0613034e12413830c05e02d9f9b5a5e87616acf8e6b3a096273",
+    "tests/data/OPRA.PILLAR/test_data.cbbo-1s.dbn.zst_docs.md": "5f993772681af91e15fe4f0dea6f88c65ea10f808b396a825aaf9a811fe0ae53",
+    "tests/data/OPRA.PILLAR/test_data.tbbo.dbn.zst_docs.md": "6c0584ff3bcfb138b3c31a3c6716af274a81b75834d50ac7954f51d90f173c03",
+    "tests/data/OPRA.PILLAR/test_data.definition.dbn.zst_docs.md": "b96fff217227e1961482f7d1930fb41eb181eba590d3c979ff2bc5a81f80db57",
+    "tests/data/OPRA.PILLAR/doc.md": "e445b636925eae6bed50f39b6a07ed17ee3f6a759717dee6582ebfc7f8daf6a1",
+    "tests/data/OPRA.PILLAR/test_data.statistics.dbn.zst_docs.md": "8f4e631d21233b224d6f4d3ce99f8bd614674ec61050c30c9a01c57a29727a5e",
+    "tests/data/NDEX.IMPACT/test_data.bbo-1m.dbn.zst_docs.md": "cbfbe8636f6f73b200001bb23dc25784d383847c7c198abaf6cd551b13894a03",
+    "tests/data/NDEX.IMPACT/index.md": "4e706b5ee6bf54f6c7fa95a83a8cb5f554a5df78f9196cbef18cb05991b119ad",
+    "tests/data/NDEX.IMPACT/test_data.mbp-10.dbn.zst_docs.md": "c99000374f8fd5c88c8a943a4c8549a34cf075c9d910aaf4f8fb218fdbb86e73",
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1m.dbn.zst_docs.md": "e75e5def82d136738bc0e770744f2f71b7d5071b6ea0447a64564ea006cfcd13",
+    "tests/data/NDEX.IMPACT/test_data.bbo-1s.dbn.zst_docs.md": "4c6975546055d30b52bcfa1083d2149d5bb989f27796bc57ff236dd0cd5800ed",
+    "tests/data/NDEX.IMPACT/test_data.mbp-1.dbn.zst_docs.md": "6e99506cd23dea6f63f06f9286b40e61190540c5217d942f8477f4df648a1042",
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1d.dbn.zst_docs.md": "af449ad2097dedc7ecf3b8938c06fee53555ec5e23a9e4bf952b0a326196111b",
+    "tests/data/NDEX.IMPACT/sub.md": "c8b6adecc68c3726a92ddc68bec15cc9b217e791013382aebac92012444a33bf",
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1h.dbn.zst_docs.md": "c242113c49e5325c6a732071196d3acbcee305d45da0cd6e22f411aa7d78a6c8",
+    "tests/data/NDEX.IMPACT/test_data.trades.dbn.zst_docs.md": "99d6961b68816e7cf7ec4e71babd04939323f7db1c54b914c969627de3779491",
+    "tests/data/NDEX.IMPACT/test_data.mbo.dbn.zst_docs.md": "f9e6229c81922507299ed36d4462221a936521c93b0905b962ab633778607c5f",
+    "tests/data/NDEX.IMPACT/test_data.ohlcv-1s.dbn.zst_docs.md": "e87a4e978459c3b179885a2f1e9fb21f0c7d3d83707393deb5e7c4d39fa5e7d1",
+    "tests/data/NDEX.IMPACT/test_data.tbbo.dbn.zst_docs.md": "21077dab9c915313d8dd9e96a024c48e52fa3e6823b237c0b3c3f9f6ce5fdace",
+    "tests/data/NDEX.IMPACT/test_data.definition.dbn.zst_docs.md": "cfc4854fda3554c3a7eb2c067f5a3bb2c1f6e1148e217e200d118476c31d7f46",
+    "tests/data/NDEX.IMPACT/doc.md": "a3c155ce7e61cdbcb15a8df3db05fdf75d2a896c1c21832e1bfc8d9e50e8c0ed",
+    "tests/data/NDEX.IMPACT/test_data.statistics.dbn.zst_docs.md": "9a20e3a823706daf256cb076ca6eabc33a231e8556454fd43febf4f93f927b7f",
+    "tests/data/GLBX.MDP3/test_data.bbo-1m.dbn.zst_docs.md": "7758454e8bb32fefba6cbd219391668f0bb00fad3794d25eee093515106e1a63",
+    "tests/data/GLBX.MDP3/index.md": "b1e3645a25152e4628b1c2bbe7bd32d5ab84f19e4a60ba5bdacff96182be4f93",
+    "tests/data/GLBX.MDP3/test_data.status.dbn.zst_docs.md": "4b998884dfc8f3b6694510d3dedad3138c1dcb230333d887b347dbf87d68bf06",
+    "tests/data/GLBX.MDP3/test_data.mbp-10.dbn.zst_docs.md": "3ac5154e8abb2d18b85ac970db1f098285c65face881ff8b4172684447332440",
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1m.dbn.zst_docs.md": "860fb1c6dc80132d5653e188c29e3e8ac8fa66ac65a2228580aa0911dab4a5c9",
+    "tests/data/GLBX.MDP3/test_data.bbo-1s.dbn.zst_docs.md": "b3a554e0efa8cb7925d3e3344135dce47ad855c2897b8f21c40f031a8a4ad1f2",
+    "tests/data/GLBX.MDP3/test_data.mbp-1.dbn.zst_docs.md": "e7c6fa501cd1ce2e323b00074facb928090acfd00154acd800adff34cf3cde32",
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1d.dbn.zst_docs.md": "2b76db7b4e0e7583379afe5828e5099cfe7ee64e4340e2a47544bf2ef12bb81a",
+    "tests/data/GLBX.MDP3/sub.md": "4b3b4be3622f38be11ac12e173dff4c9d5b3d3014c4c76d6271a74358950d38f",
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1h.dbn.zst_docs.md": "0edccf8d6805d2a50ea4c1269a464c12851e4b3bedb1aae889a551a8b4eb6d41",
+    "tests/data/GLBX.MDP3/test_data.trades.dbn.zst_docs.md": "671570fd93643439aa794b77d20a7d8fcfea6141499211389752f1dc19e24088",
+    "tests/data/GLBX.MDP3/test_data.mbo.dbn.zst_docs.md": "5df01819925536915f0d77436fd6ffa9f0841c4e47d7cca33149ce04d1895c29",
+    "tests/data/GLBX.MDP3/test_data.ohlcv-1s.dbn.zst_docs.md": "d06fb33d7715a8990f8e956bffa7be75a4f167d4a3d56bb492b013395b4049be",
+    "tests/data/GLBX.MDP3/test_data.tbbo.dbn.zst_docs.md": "c9ae8539fc05cbf520aa71b65ce9164be33fc7c7a5b05cc7df44a8f9816d2fb3",
+    "tests/data/GLBX.MDP3/test_data.definition.dbn.zst_docs.md": "c1b880c275a933b39c6432ed69b8e9da9c94a2bc6586b7c6eaa3e98a457daeda",
+    "tests/data/GLBX.MDP3/doc.md": "e9518dd132a6e290d05f9d7d75f6acfc127ffeef2a122e757dfb71fb141e60f4",
+    "tests/data/GLBX.MDP3/test_data.statistics.dbn.zst_docs.md": "b63bfba526ac61e35d8c8fa05ad674acb70ff5c6189e21065a3b7a2773775a38",
+    "tests/data/REFERENCE/test_data.corporate-actions-pit.jsonl_kw.md": "c513deeeb96939bb300924bb969f527a24b39d246b3553bb1f1eea2aff54b32a",
+    "tests/data/REFERENCE/index.md": "f006864971dacd522ab8946b1aabce386efaae85c2aff596012b9384d2897897",
+    "tests/data/REFERENCE/test_data.adjustment-factors.jsonl_kw.md": "286578d15f89d4fe62f2079956e9182ccf0bd05ca5ad95a554850b0f33dbb39a",
+    "tests/data/REFERENCE/test_data.corporate-actions.jsonl_kw.md": "28ac4271bf66a0a455e78ba2eda7924154b5f609b15aabb49df1a62733863086",
+    "tests/data/REFERENCE/test_data.adjustment-factors.jsonl_docs.md": "b78d1c79f3fa871ae618f8b1805a81b0b0e098777f3b7a3cb5c3114a3a61a561",
+    "tests/data/REFERENCE/test_data.security-master.jsonl_docs.md": "f4957f192f0e550abbd7be09067bb7e1da983a4e130233cf64924132b533371a",
+    "tests/data/REFERENCE/sub.md": "a3633046151d0a86da05cc8e86b9f47ae9e5f81e077a301373d4526bc97f2656",
+    "tests/data/REFERENCE/test_data.corporate-actions-pit.jsonl_docs.md": "21748d3dad6413d26e0eca3ae22690b2ea4eeb5188118daca5b6ccde05d18047",
+    "tests/data/REFERENCE/test_data.security-master.jsonl_kw.md": "0a6e79f80131bfa577178d0fe42f4d2a61599aa1312e72359270c6efe621b957",
+    "tests/data/REFERENCE/test_data.corporate-actions.jsonl_docs.md": "cd1148dda85de4f56667cdae622196cd155aa234f6956ac1e57e3df8a6c11c58",
+    "tests/data/REFERENCE/doc.md": "2ed8a0bfb9948b0242701e9e865edfb61b4167423240c80861dc05e22ba6f31f",
+    "tests/data/XNAS.ITCH/index.md": "19c2dfaaff21e72a3f24b36872bf028eb6a33a2c28aad23620f4fc13a7ad56cd",
+    "tests/data/XNAS.ITCH/test_data.mbp-10.dbn.zst_docs.md": "a6617c5e08752f91c7b37a57f2daaa4653af71fcb97ba519dbbc9ef8ab121767",
+    "tests/data/XNAS.ITCH/test_data.imbalance.dbn.zst_docs.md": "61873417c24432e0deadc7f2c369387204eaf9b19dd41db6143fc483853e8c8c",
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1m.dbn.zst_docs.md": "1a71a032f899f9aadd72292fad5302783b07ed8cd8e371322f7308bc372eec06",
+    "tests/data/XNAS.ITCH/test_data.mbp-1.dbn.zst_docs.md": "487d787e2e40ae33048ceea23752052ba746968827d9bedd2ece142d10220030",
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1d.dbn.zst_docs.md": "d7d6ff5b813be464448b18c2f1df72cd55a121ee47a09c701e98490cb6772271",
+    "tests/data/XNAS.ITCH/sub.md": "4b2ef3b7ba255a4be1909b38e2f630904e85a436da037a53722e4530defe2c66",
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1h.dbn.zst_docs.md": "01e7bbb377cff33a7b33acc6a653bfba398171f9e8451f48601929b2fa699b8c",
+    "tests/data/XNAS.ITCH/test_data.trades.dbn.zst_docs.md": "3d821c0b0557588490f8d1ad7df41f55b76e24e1320bdbd54fddc9bb2be115ec",
+    "tests/data/XNAS.ITCH/test_data.mbo.dbn.zst_docs.md": "7b2b71feefdfdf0f9938bbeb4842dc7eb3c34e5f19bfcb11a3c2129c671752e9",
+    "tests/data/XNAS.ITCH/test_data.ohlcv-1s.dbn.zst_docs.md": "392eaea787dedb04166c2b9722bd31dcdb9085605c8b76400954acf236f722fb",
+    "tests/data/XNAS.ITCH/test_data.tbbo.dbn.zst_docs.md": "df86cab1bfd9af9600d9302aa51d848b54c9268a7d3818008c598a13b90b20d0",
+    "tests/data/XNAS.ITCH/test_data.definition.dbn.zst_docs.md": "f3aa7d72f5e3c8c192edbf3ed18b93ab59db5a0087b8119ab02a559899a0f382",
+    "tests/data/XNAS.ITCH/doc.md": "59cd5ed1dbfbd5379225f0f5c81f5775cb2ebb94dc4933d36b327bb6677e5278",
+    "tests/mockliveserver/server.py_docs.md": "6b0c6f318591b94dc11a2f810145a60262b54580dc12e59db4b9162813aa725c",
+    "tests/mockliveserver/controller.py_kw.md": "3dea739644a7bc100a0b6f0251b3536a875fc4cc04e84f8fabf6d3b28cbf1a82",
+    "tests/mockliveserver/source.py_docs.md": "c6021dbe2ec7ef2a7ea166ae9565f04ec904eec350d25a383e9629afa40664c0",
+    "tests/mockliveserver/index.md": "b0c682afdcd96e186cdfe7af5bd5db500d3fb2512dfb75ee16d4eb9f291e8ae2",
+    "tests/mockliveserver/fixture.py_kw.md": "9b5ad2ab31fc0a9d000d18acf4ba30cecd10f2395e69bd182c816ce8f201b701",
+    "tests/mockliveserver/__main__.py_kw.md": "54d06d4c5c0e541ca1ee53a6f296ce51fa1e3ae31dcf02177f049c5b5a6c0ece",
+    "tests/mockliveserver/fixture.py_docs.md": "e1d6fe5ca2c4eade8c07e0420ac3cd5007d8ab9151d92e54e5742e52526d9ae4",
+    "tests/mockliveserver/controller.py_docs.md": "725312bd0a0517903516a2b00f50ad5e9615a3efa696378d6796c66f255bc9bc",
+    "tests/mockliveserver/source.py_kw.md": "49de7326209e63e404d782c126be25970be57c36a3d43ce94955e221fda03f4f",
+    "tests/mockliveserver/__main__.py_docs.md": "e435cf96f2a32acef1a4d10a2951ba54e9bf34f789e7c9db9134bba80bd20dd5",
+    "tests/mockliveserver/__init__.py_kw.md": "d06a054f1ff7821c0c850713ff854f380397986e40dc5992a393e2b818dfa62b",
+    "tests/mockliveserver/sub.md": "6545aa435c747920067e54a07bfd0cd59e552b71c9a185b4cffa6e7e3b73b5fc",
+    "tests/mockliveserver/server.py_kw.md": "200b5052a80e24ae7c686e3a08577d31e1d373ed1c49301df945d00239325bba",
+    "tests/mockliveserver/__init__.py_docs.md": "7aac2825fd7a05d922aaadbbc2c83cacec678b8fe2d663d5e5e849e4ce904b2b",
+    "tests/mockliveserver/doc.md": "82b1c24297e99954981e002b88baec827bac6aba3158c37521c0f3490bea4ebc",
+    ".github/ISSUE_TEMPLATE.md_kw.md": "450f8113ea5308154b9ec5f887eb3db1d9b3eb37c9dc0689758fcacdda236047",
+    ".github/index.md": "2c834e9831e37e5781884b07b9d264e514453bd8e9ae47291130db59783566d6",
+    ".github/PULL_REQUEST_TEMPLATE.md_docs.md": "636b9803efe327899678a57f95e7d262b72804dd13344c4afff3a22df9428eb5",
+    ".github/ISSUE_TEMPLATE.md_docs.md": "47aaee1b517ba7495d8b7f5b0faa65b40450359566b2a8ac4cb9b3ba051dbf00",
+    ".github/PULL_REQUEST_TEMPLATE.md_kw.md": "afe078c95e1a8c927798bf334558c897d482882e23ec1d6caa329ec02b079760",
+    ".github/sub.md": "e8512d28cdeefae86542a683a6a0d71b22a8e28b4c5674e33fa66e451948f8d1",
+    ".github/doc.md": "ae1dad5244800ce7fd328faef2739a8d92a1cdc0279867ea4fb4705368d6999e",
+    ".github/workflows/release.yml_kw.md": "ea4040610ff4cb3653650b3287e6faa91e488e6072d145532c1f2d16e79e80f0",
+    ".github/workflows/index.md": "bfe9ea3bc881d4c309e4ad5d90ee361a2c9e4f238cc095c44d42955fc8ea3b5c",
+    ".github/workflows/test.yml_docs.md": "8d23b202105a0da063637084b77aff8615cb1cb047f2ffa51b8eff8edde88742",
+    ".github/workflows/test.yml_kw.md": "c0407b5a0792b2a52f0e8964a496cb3c1020d41002a5c86a0a84ee4a3a2d0f5c",
+    ".github/workflows/release.yml_docs.md": "97993a1e0072aebb5db85c5704134f123710945c1b0d184771ac863cb7e138f2",
+    ".github/workflows/sub.md": "b6b139fcf9b25ddf6e184b400efe201a1c2c8900c903aac8d72315a76ef341a1",
+    ".github/workflows/doc.md": "a1924d94fa0f1198ebf049626469e02a938a6a154bdee8cf6a5e19a5617ab2d4",
+    "databento/index.md": "063d828fdf7c5bd064a9eedc890950d7a3848fbff876b1c0fe020f9900140b7a",
+    "databento/version.py_docs.md": "6162474485b0565968a97debf9dea2a1d53d65ecec1f33d7cd7b23c694423ba5",
+    "databento/__init__.py_kw.md": "5924c5865f7461bee8b5ca68f3aa45c5cc230a81c42b54a3a404cae2d4fa4222",
+    "databento/py.typed_docs.md": "6f0d27a28a30d39191b267e5c1335eb2f9ec6817b4411f4dab9ffd1ac13a1073",
+    "databento/sub.md": "0ddb8a429165498ff37da39c294d6095155f4cb294feedfec3d8f9db98d50d74",
+    "databento/__init__.py_docs.md": "15c35ec628f05c1e466f6dce247461762ded15eafabfb478fc0d81a7f6eb80fe",
+    "databento/doc.md": "26b4f1e185ed32952a8fcd3ef62c40c510d775474f19e914a3062595c97e31e1",
+    "databento/version.py_kw.md": "8bb8415e1cb9e475d2f359637cde69f55f65ed6003c2e61740bd1ebfb303edff",
+    "databento/py.typed_kw.md": "9d72eb3235544ca937d9cd384c28de738fb2b6f9a31345fc3105dab7ca75e0e4",
+    "databento/live/session.py_docs.md": "67910d3f8f4bd39eb14f3cbf63ed25cde12fb7d10b0bb98957a0112b182ce3bc",
+    "databento/live/index.md": "dbe5befbdb3a11f5875c5edfcafd84c1b823ea2c389aa0b8ad3856f9ace30fd5",
+    "databento/live/protocol.py_docs.md": "893acc4030572f22a6d054950d8f8259df6ac39acac44cccd9b8a98ae502ff7e",
+    "databento/live/session.py_kw.md": "5357b438a1b21662a802a764153f2da76831d196b4159781ea48d559e6ee4948",
+    "databento/live/protocol.py_kw.md": "8e31c741b310d62e11229fff24e03ffdc71f3cf7481eaa96a024d5ce6d488b9e",
+    "databento/live/gateway.py_kw.md": "536bf6c8bee43d6b951d72d0d6d693b1f784b09ef9172033fa424e7f46c33450",
+    "databento/live/client.py_kw.md": "b99c6f4a196862ccbcb32d7b782ea176ae6074c9f6eb1e4a9ced8be55029e3c5",
+    "databento/live/__init__.py_kw.md": "c44a1566752c8d1515f6a7a5336ebfed0b76ed0df2498bdebb4f58bb782ba0e5",
+    "databento/live/sub.md": "0498c6ab6ef1a57e5f6aaddb777dca197695c1723e2ba2b01451f61fedb6d48a",
+    "databento/live/gateway.py_docs.md": "529db46ce33c45219634d9a515636cfc48107a0a83d92e70a60faa96199432a5",
+    "databento/live/client.py_docs.md": "2ec5eed8d3dcff850c4f8526f13adab60a2efc6e6274bda321c217389f8958de",
+    "databento/live/__init__.py_docs.md": "4165d1786bcefccb0c01860bfafedd35b604ecb93c1e58a76eeef8a3e1dce1b6",
+    "databento/live/doc.md": "7aaa5788a95a94ef7627107a03fb2f76338a85b0c2b4cdefd0f1dfafbd5c4e61",
+    "databento/historical/index.md": "3c1f78d4ed5f3aa164fba82d1f91f393cb139c38084da3abfe0e676074557cf5",
+    "databento/historical/client.py_kw.md": "76b37c3d4de0adbb91ca44525c8d6a6a97e6429ef04e76d953db69cecbec846f",
+    "databento/historical/__init__.py_kw.md": "3de87573470a4f69ff72fb9633a60ce462d93d3cec8faa0e73d0e1dd4414608b",
+    "databento/historical/sub.md": "8d7cbc040272e6207a62daea56cb08263d91a266b3a851f2cc04fb31e8658be2",
+    "databento/historical/client.py_docs.md": "1facd3a9c91d2812ee04dcee6695b2c1067d09e470e704fbc3cbd4f10453aad7",
+    "databento/historical/__init__.py_docs.md": "679a956f1de559603de35f6d039ec8b71ad19909940a9b2204445f614c8db987",
+    "databento/historical/doc.md": "ce720d8432995dfaf22b9e152144903522023be3b40589f0f619d97f6addb9e4",
+    "databento/historical/api/batch.py_docs.md": "e2c2aa09874ef1771065367c151cfd81e57733dc7f2fd075dc1c1e0993677202",
+    "databento/historical/api/index.md": "b208612f44627b7aca9ec7e7787bf8975478163d4545504111b398b968045678",
+    "databento/historical/api/timeseries.py_docs.md": "5429960340ad4a66dbde9103918ac23a873b0f161d4ade90d624b9a5ec7f2df6",
+    "databento/historical/api/batch.py_kw.md": "b1241a0bcce144a8367c4a219171927e177a2075e0f41d62c76faa7b10d56676",
+    "databento/historical/api/metadata.py_kw.md": "1a6de30411208835e89a300d31eefc78c7780ab2c4cce5f8d5c29dd23eb70fa6",
+    "databento/historical/api/symbology.py_kw.md": "f7cc4dfc9ba82b769f859487c53e17b934b49a9af847f6bd72d95606fdfb7e91",
+    "databento/historical/api/__init__.py_kw.md": "0e082ecfccaee93eee93590d81b80ef0082a530b54ecece54d34a4b476ce587f",
+    "databento/historical/api/sub.md": "7c3fc441c479b3e2d55cffcc494149850ef47229e222f97f02ee8be648a7402a",
+    "databento/historical/api/symbology.py_docs.md": "a52e249361a31f3c484e3f614b91c096870511a4a0faae7956c38783b1672db5",
+    "databento/historical/api/timeseries.py_kw.md": "fe65dbc4e62b534547e391b624bcd5d706be9841cd2f18d243531943ff11a240",
+    "databento/historical/api/__init__.py_docs.md": "e4148bf79336b359a198537d6473491d065d2b4e52821d228def5f74dfa9b4d6",
+    "databento/historical/api/doc.md": "2665c3c2cdb515df74d5e0837fed57fcf16bea53032fda6adea30b4181ff04d6",
+    "databento/historical/api/metadata.py_docs.md": "d13167495aa1d76c8e176bf86b1dd47290cb5b907bc6dbee67b62373aff66d81",
+    "databento/reference/index.md": "a4ce827516ddf7505f4ebf05a9901e52af8fb4159002a938aa5c38003779eac2",
+    "databento/reference/client.py_kw.md": "51aac8bac7a590a803a40ebf6be64c5f860141efe02e733117faa5e546e74fbb",
+    "databento/reference/__init__.py_kw.md": "64f10752c2211036b75a368bbf506e3cc9463505e4f61736d68827b8c70ca4c1",
+    "databento/reference/sub.md": "31daf63678284b00b155a147f572c59d673250ee6f180feb8cfbe64e79e3f42a",
+    "databento/reference/client.py_docs.md": "0b48f483bb5a38d32de72fe649f4dca966d82df3423cddd5701baf73fe87845a",
+    "databento/reference/__init__.py_docs.md": "83d8b61e20e6ae4c5380dd003d2374c8b57a750afe13a298ffea0369a4abba29",
+    "databento/reference/doc.md": "bfae6f650205c55997529cbd56c60d155ab5e27f7846a6cdbf96bc2864a0b1b5",
+    "databento/reference/api/index.md": "3f677c3148948d80b46bd7eb0a47c197f48a80f92b79a5d5da510e9d30d6276f",
+    "databento/reference/api/adjustment.py_docs.md": "90edc46cc21da901516933f01df26e8b0f2e80cec34c7ca6254e28df74a14860",
+    "databento/reference/api/security.py_kw.md": "5f7153a1a0dabb515ec32948fd00d6c16ca2cb3a62b39e904a5da812fa14bcf2",
+    "databento/reference/api/__init__.py_kw.md": "c9500ccae81a23e8e59c685eb138503c9283aa016e0bc331bc661a73ddfbe810",
+    "databento/reference/api/sub.md": "dafbe7de1bc18ca1edc5fab3ccc3153ee1620d0c089a662d48ae8c630f2d814b",
+    "databento/reference/api/adjustment.py_kw.md": "2cbe8b03c44d909561d56a99c02b3b03694507c29c5cb8769f263624e9755086",
+    "databento/reference/api/__init__.py_docs.md": "b6989f8e3568b08cafb1c3ade18585fba5d9cb1a155e0b4842da3c1defffa832",
+    "databento/reference/api/doc.md": "d998196b2996d02ad53457cb0d0d8ba5fc84002b31514676c6a4cb2d02f8e75f",
+    "databento/reference/api/corporate.py_kw.md": "58b5cbdc79a5913827d9993c021602d2eb9e2b9f573fdb74fd4421d784a83c74",
+    "databento/reference/api/corporate.py_docs.md": "f0eb9b7e69208662cdf0d56f959c675af319354d38770f9c14d56c87cb79883d",
+    "databento/reference/api/security.py_docs.md": "501f8298a1401495d1d7ae6a2c325a5d38c59ed6dec94edb01baa1d422eac56f",
+    "databento/common/types.py_docs.md": "a5e5bc6f22615afaea945a7ee3b06cd36f704d3f7089672d9bff193da2e6be29",
+    "databento/common/cram.py_docs.md": "9831a7b24254880e2ac55dc88011e7cb89726e6e93d0a7cd65b73ec7e6fbb7a2",
+    "databento/common/types.py_kw.md": "a2a64f84b6b89f54840b1b87ae805ee699147c88fcc991ba8fccf09fd75c9a2c",
+    "databento/common/validation.py_kw.md": "86eba7520d23ae4eedefd2e20d224f731d8ef3db0a70cf72402b442dcbda098d",
+    "databento/common/parsing.py_kw.md": "f61d00096e2dada3ad76ebf30a22b95f3009fd0a970ba9d1c7e1aa33137a9534",
+    "databento/common/index.md": "bd06e496e1b527f75a3382e2ec8b417e906ec1512ebe3b4b38d80f9bb9966102",
+    "databento/common/system.py_docs.md": "f3305b39c83433c58d4c254909b7e3d5d4a5d2120b1a91a8405e2751daa1da02",
+    "databento/common/publishers.py_kw.md": "2e65333fcf8b5f1e47acd723d1eb395a247cdc64b4be4ea0c060221fe4cd7be2",
+    "databento/common/validation.py_docs.md": "8437470902defa62ddaca8229a79efa85ae86a8396023d0bdce7a6901ee116ee",
+    "databento/common/cram.py_kw.md": "2423979454386965538d9c1d5139ae07319697bc04a1f0ccdcf5f7c86d74878d",
+    "databento/common/iterator.py_docs.md": "9982db6ea9b1746e62579395efec40a9bb453d8443478d9056ce7a534e90b2d5",
+    "databento/common/http.py_kw.md": "339023f5be152fb38ff105c135ef22fb0e192339054606a3cec2e39f809fb153",
+    "databento/common/bentologging.py_kw.md": "6a8dac319720ed37b2ea472b5ba396657edf2b4475041a267b808a9fae31cd63",
+    "databento/common/publishers.py_docs.md": "85c7106012650e9124152dd4660549d14dd9f1d6cabc828a457d52c8a25de9be",
+    "databento/common/constants.py_kw.md": "0edaf63fedae7de39b372f99b4da4cdf9e8fab19003374e3f16d31d6bce60af1",
+    "databento/common/error.py_kw.md": "13330b4d22516ca18f33277e110efb50b0ce401d0646229bccf1f8671767d8df",
+    "databento/common/enums.py_kw.md": "fcd1559c8880fa2ededd160c9a2920ea62718c4f40018c5cd5bf0e3b8af72112",
+    "databento/common/symbology.py_kw.md": "0a46c45dbef5e141a1e5eabd809a29a6735e03f1a6dc45cbb9d27c51d1e68581",
+    "databento/common/parsing.py_docs.md": "2b9e7004349d5b13f36dca68a13e7a6e3fae9995773a16fb6d295a9a916f4f30",
+    "databento/common/dbnstore.py_docs.md": "cd9e00676112e0e8aaa7ba48103be8e6fd8ef60ed007b518ab820f5e73ff7cc9",
+    "databento/common/system.py_kw.md": "c8bcfbaeabdd5ed9c829a08a4e4f273b33455150e490b7edc776717a92740d40",
+    "databento/common/constants.py_docs.md": "6faabea9c9aafa5fdd3a2f37f29431d4a4331bf64a3bf222688726fccb8a6e09",
+    "databento/common/__init__.py_kw.md": "a286ffa8ee4b719673a8ca723b291be5f748fb76f5d7ada097e1c2c31ccf05d4",
+    "databento/common/dbnstore.py_kw.md": "c0e9ba7928f839c7e38f4ce14f8d4043d04a8db565ff2f227c939a3260bbd3ef",
+    "databento/common/http.py_docs.md": "d4d1ae1afb1fe50b86ce27e00716218966a47694d7661b73c9d98559a76a340a",
+    "databento/common/sub.md": "71304395809ad3c16f528261f1963f70191d8be8d764db7f5a982f47b6da12a4",
+    "databento/common/bentologging.py_docs.md": "ff3ee8eda062457138469a3570554cad7820536dead990e345d8d191eab1a7a0",
+    "databento/common/symbology.py_docs.md": "96afd92bea7a4acf7a9f0c1044b0f2c3b0cff56c830abbfc75851876bb9e22b4",
+    "databento/common/error.py_docs.md": "b9c12d403de2a9c1ef51f35fc8aae2606311030fc712f72983d363f42a02f2ae",
+    "databento/common/iterator.py_kw.md": "aca5e6217fb57b4ae6ef92d51f91e29e644237bf9955600a2b98c94b82f731cf",
+    "databento/common/__init__.py_docs.md": "a7e75f4ce4bed5d17d7c6688e800183cdde368303f7854fc7195c7f358908476",
+    "databento/common/doc.md": "10b43cad1efa103b8eb350738eb87e3119cb07624cfe90ab8841871dd32146cd",
+    "databento/common/enums.py_docs.md": "2cff07ab6f3a778fdda90838b26a4eb6f3899e0c9c0f2f5fe55a12e9b003adaf",
+    "scripts/lint.sh_docs.md": "cdd291d1397d55ae9cb5ed4a9b7cba6b9c5283d59e301a3916c04905543c7d6e",
+    "scripts/build.sh_docs.md": "152f7b9a3682cead2e81c62158ae4897bc8b08c53a0e4f0b2756a305b4d8704d",
+    "scripts/index.md": "12805ad2c1ec9c116984567b2433db6eacab01a2181b4669ed9bb08235ec413a",
+    "scripts/test.sh_docs.md": "b20930c83adcca187585556f60da47f79be03e75a6f6a4eebb3b9eb0adef109c",
+    "scripts/test.sh_kw.md": "1893b2140326195b6e56d028490e16ae84ab1435b6af2fc39961bc7f12445d4d",
+    "scripts/lint.sh_kw.md": "aeb5ae04069dd5eb91bb46a77a152463de6d0fd81cf3d21b9ba6753d5102b210",
+    "scripts/sub.md": "f8e9b4b1cf4239fa567726b22186f87442693029d43b66d6fa723faf0d540472",
+    "scripts/doc.md": "a49619b68a0420069d267769c83cca69c5967b998856b1b2506571860f7d78bc",
+    "scripts/build.sh_kw.md": "7c285107d35e94ef836d946b796f9c3039c0972051e576e81ad4a4e7fea3475b",
+    "notebooks/index.md": "608e5af391c2e2564767a8014f85e03f8d887366f77097a3b013a0d6e0994ebe",
+    "notebooks/quickstart.ipynb_docs.md": "efac9188ca3f91367b6d0a940929d5de666fc6296edbe67c4b0a97492756af68",
+    "notebooks/quickstart.ipynb_kw.md": "eca43958c0fd39e75c883d2f615c723bee3124ad0e2f1b87d702a19e09758a75",
+    "notebooks/sub.md": "9e90282e2a6a85844bbfe1fed4db70673febc5b7f021d5b10aa5fb1efd31a926",
+    "notebooks/doc.md": "a333bc2899de560c1fa67c6d4c62f8332e32d78ae93881d9ec62a4441a1b77f0"
+  }
+}

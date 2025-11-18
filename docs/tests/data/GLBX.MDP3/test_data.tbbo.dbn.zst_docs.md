@@ -1,0 +1,24 @@
+# Binary File: test_data.tbbo.dbn.zst
+
+## File Metadata
+
+- **Path**: `tests/data/GLBX.MDP3/test_data.tbbo.dbn.zst`
+- **Type**: Binary file
+- **Size**: 256 bytes
+- **Extension**: `.zst`
+
+## Description
+
+This is a binary file and cannot be displayed as text.
+
+### Likely File Type
+
+Zstandard compressed file
+
+### Suggested Handling
+
+Use `zstd -d` or Python `zstandard` module to decompress.
+
+## Related Files
+
+This file is part of the repository but requires specialized tools to view or edit.
